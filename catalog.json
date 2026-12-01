@@ -1,0 +1,678 @@
+{
+  "schema_version": 1,
+  "roles": [
+    {
+      "id": "frontend",
+      "name": "Web 前端",
+      "purpose": "把输入与服务结果表达成用户可理解的界面状态",
+      "related": [
+        "backend",
+        "qa",
+        "native"
+      ],
+      "tasks": [
+        "frontend-01",
+        "frontend-02",
+        "frontend-03",
+        "frontend-04",
+        "frontend-05",
+        "frontend-06"
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "业务后端",
+      "purpose": "把业务规则落实成可恢复的数据与接口行为",
+      "related": [
+        "frontend",
+        "qa",
+        "data",
+        "sre",
+        "security"
+      ],
+      "tasks": [
+        "backend-01",
+        "backend-02",
+        "backend-03",
+        "backend-04",
+        "backend-05",
+        "backend-06"
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "测试与 QA",
+      "purpose": "把需求变成可复现并能发现错误的证据",
+      "related": [
+        "frontend",
+        "backend",
+        "native",
+        "security",
+        "agent"
+      ],
+      "tasks": [
+        "qa-01",
+        "qa-02",
+        "qa-03",
+        "qa-04",
+        "qa-05",
+        "qa-06"
+      ]
+    },
+    {
+      "id": "native",
+      "name": "Native 客户端",
+      "purpose": "在设备生命周期、网络与权限变化中维持用户任务",
+      "related": [
+        "frontend",
+        "backend",
+        "qa",
+        "security"
+      ],
+      "tasks": [
+        "native-01",
+        "native-02",
+        "native-03",
+        "native-04",
+        "native-05",
+        "native-06"
+      ]
+    },
+    {
+      "id": "sre",
+      "name": "平台与 SRE",
+      "purpose": "发布、观测、定位与恢复业务服务",
+      "related": [
+        "backend",
+        "data",
+        "inference",
+        "qa"
+      ],
+      "tasks": [
+        "sre-01",
+        "sre-02",
+        "sre-03",
+        "sre-04",
+        "sre-05",
+        "sre-06"
+      ]
+    },
+    {
+      "id": "data",
+      "name": "数据工程",
+      "purpose": "把业务数据变成可回放、可追溯的指标与样本",
+      "related": [
+        "backend",
+        "algorithms",
+        "training",
+        "frontend"
+      ],
+      "tasks": [
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06"
+      ]
+    },
+    {
+      "id": "algorithms",
+      "name": "算法与搜索推荐",
+      "purpose": "把任务转换为候选、计算步骤、复杂度与效果评估",
+      "related": [
+        "data",
+        "backend",
+        "training"
+      ],
+      "tasks": [
+        "algorithms-01",
+        "algorithms-02",
+        "algorithms-03",
+        "algorithms-04",
+        "algorithms-05",
+        "algorithms-06"
+      ]
+    },
+    {
+      "id": "training",
+      "name": "机器学习与大模型训练",
+      "purpose": "用数据改变模型行为，并证明效果在未见数据上成立",
+      "related": [
+        "data",
+        "algorithms",
+        "inference",
+        "agent"
+      ],
+      "tasks": [
+        "training-01",
+        "training-02",
+        "training-03",
+        "training-04",
+        "training-05",
+        "training-06"
+      ]
+    },
+    {
+      "id": "inference",
+      "name": "模型推理工程",
+      "purpose": "在资源约束下测量并交付模型生成服务",
+      "related": [
+        "training",
+        "sre",
+        "agent"
+      ],
+      "tasks": [
+        "inference-01",
+        "inference-02",
+        "inference-03",
+        "inference-04",
+        "inference-05",
+        "inference-06"
+      ]
+    },
+    {
+      "id": "agent",
+      "name": "大模型应用与 Agent",
+      "purpose": "把生成、检索和工具组织成可验证的任务行为",
+      "related": [
+        "backend",
+        "security",
+        "inference",
+        "qa"
+      ],
+      "tasks": [
+        "agent-01",
+        "agent-02",
+        "agent-03",
+        "agent-04",
+        "agent-05",
+        "agent-06"
+      ]
+    },
+    {
+      "id": "security",
+      "name": "安全工程",
+      "purpose": "在身份、资源和外部输入之间执行可检验的边界",
+      "related": [
+        "backend",
+        "frontend",
+        "native",
+        "agent",
+        "qa"
+      ],
+      "tasks": [
+        "security-01",
+        "security-02",
+        "security-03",
+        "security-04",
+        "security-05",
+        "security-06"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "frontend-01",
+      "role": "frontend",
+      "title": "提交超时",
+      "prerequisites": "请求标识、页面状态",
+      "path": "references/roles/frontend-01.md"
+    },
+    {
+      "id": "frontend-02",
+      "role": "frontend",
+      "title": "搜索结果乱序",
+      "prerequisites": "异步响应、当前输入",
+      "path": "references/roles/frontend-02.md"
+    },
+    {
+      "id": "frontend-03",
+      "role": "frontend",
+      "title": "分页重复与漏项",
+      "prerequisites": "排序、分页边界",
+      "path": "references/roles/frontend-03.md"
+    },
+    {
+      "id": "frontend-04",
+      "role": "frontend",
+      "title": "登录失效",
+      "prerequisites": "身份、并发请求",
+      "path": "references/roles/frontend-04.md"
+    },
+    {
+      "id": "frontend-05",
+      "role": "frontend",
+      "title": "页面卡顿",
+      "prerequisites": "渲染、主线程、测量",
+      "path": "references/roles/frontend-05.md"
+    },
+    {
+      "id": "frontend-06",
+      "role": "frontend",
+      "title": "表单与可访问性",
+      "prerequisites": "输入校验、焦点",
+      "path": "references/roles/frontend-06.md"
+    },
+    {
+      "id": "backend-01",
+      "role": "backend",
+      "title": "创建接口与契约",
+      "prerequisites": "输入输出、状态码",
+      "path": "references/roles/backend-01.md"
+    },
+    {
+      "id": "backend-02",
+      "role": "backend",
+      "title": "重复提交与幂等",
+      "prerequisites": "唯一约束、事务",
+      "path": "references/roles/backend-02.md"
+    },
+    {
+      "id": "backend-03",
+      "role": "backend",
+      "title": "事务与库存",
+      "prerequisites": "原子写入、并发",
+      "path": "references/roles/backend-03.md"
+    },
+    {
+      "id": "backend-04",
+      "role": "backend",
+      "title": "缓存过期与旧值",
+      "prerequisites": "读写顺序、缓存键",
+      "path": "references/roles/backend-04.md"
+    },
+    {
+      "id": "backend-05",
+      "role": "backend",
+      "title": "异步队列与重试",
+      "prerequisites": "任务身份、确认",
+      "path": "references/roles/backend-05.md"
+    },
+    {
+      "id": "backend-06",
+      "role": "backend",
+      "title": "接口查询慢",
+      "prerequisites": "索引、执行计划",
+      "path": "references/roles/backend-06.md"
+    },
+    {
+      "id": "qa-01",
+      "role": "qa",
+      "title": "把需求变成断言",
+      "prerequisites": "输入、状态、预期",
+      "path": "references/roles/qa-01.md"
+    },
+    {
+      "id": "qa-02",
+      "role": "qa",
+      "title": "边界与异常路径",
+      "prerequisites": "等价类、边界值",
+      "path": "references/roles/qa-02.md"
+    },
+    {
+      "id": "qa-03",
+      "role": "qa",
+      "title": "选择测试层次",
+      "prerequisites": "单测、集成、端到端",
+      "path": "references/roles/qa-03.md"
+    },
+    {
+      "id": "qa-04",
+      "role": "qa",
+      "title": "稳定复现与红绿验证",
+      "prerequisites": "基线、冻结用例",
+      "path": "references/roles/qa-04.md"
+    },
+    {
+      "id": "qa-05",
+      "role": "qa",
+      "title": "偶发失败分诊",
+      "prerequisites": "时序、隔离",
+      "path": "references/roles/qa-05.md"
+    },
+    {
+      "id": "qa-06",
+      "role": "qa",
+      "title": "回归与发布验收",
+      "prerequisites": "风险、变更范围",
+      "path": "references/roles/qa-06.md"
+    },
+    {
+      "id": "native-01",
+      "role": "native",
+      "title": "切后台与旧回调",
+      "prerequisites": "页面身份、生命周期",
+      "path": "references/roles/native-01.md"
+    },
+    {
+      "id": "native-02",
+      "role": "native",
+      "title": "主线程卡顿",
+      "prerequisites": "UI 线程、异步任务",
+      "path": "references/roles/native-02.md"
+    },
+    {
+      "id": "native-03",
+      "role": "native",
+      "title": "权限拒绝",
+      "prerequisites": "授权状态、系统回调",
+      "path": "references/roles/native-03.md"
+    },
+    {
+      "id": "native-04",
+      "role": "native",
+      "title": "离线与同步",
+      "prerequisites": "本地状态、冲突",
+      "path": "references/roles/native-04.md"
+    },
+    {
+      "id": "native-05",
+      "role": "native",
+      "title": "大文件上传",
+      "prerequisites": "分片、任务身份",
+      "path": "references/roles/native-05.md"
+    },
+    {
+      "id": "native-06",
+      "role": "native",
+      "title": "进程回收与本地缓存",
+      "prerequisites": "持久状态、账号隔离",
+      "path": "references/roles/native-06.md"
+    },
+    {
+      "id": "sre-01",
+      "role": "sre",
+      "title": "服务没启动还是超时",
+      "prerequisites": "进程、端口、请求标识",
+      "path": "references/roles/sre-01.md"
+    },
+    {
+      "id": "sre-02",
+      "role": "sre",
+      "title": "发布与健康检查",
+      "prerequisites": "版本、就绪、存活",
+      "path": "references/roles/sre-02.md"
+    },
+    {
+      "id": "sre-03",
+      "role": "sre",
+      "title": "回滚与数据库兼容",
+      "prerequisites": "版本契约、数据结构",
+      "path": "references/roles/sre-03.md"
+    },
+    {
+      "id": "sre-04",
+      "role": "sre",
+      "title": "日志指标与追踪",
+      "prerequisites": "事件、聚合、请求链路",
+      "path": "references/roles/sre-04.md"
+    },
+    {
+      "id": "sre-05",
+      "role": "sre",
+      "title": "容量与背压",
+      "prerequisites": "到达率、并发、队列",
+      "path": "references/roles/sre-05.md"
+    },
+    {
+      "id": "sre-06",
+      "role": "sre",
+      "title": "故障恢复与交接",
+      "prerequisites": "影响范围、时间线",
+      "path": "references/roles/sre-06.md"
+    },
+    {
+      "id": "data-01",
+      "role": "data",
+      "title": "日报指标口径",
+      "prerequisites": "聚合、时间与金额",
+      "path": "references/roles/data-01.md"
+    },
+    {
+      "id": "data-02",
+      "role": "data",
+      "title": "重复事件去重",
+      "prerequisites": "事件身份、唯一约束",
+      "path": "references/roles/data-02.md"
+    },
+    {
+      "id": "data-03",
+      "role": "data",
+      "title": "迟到数据与补算",
+      "prerequisites": "业务时间、处理时间",
+      "path": "references/roles/data-03.md"
+    },
+    {
+      "id": "data-04",
+      "role": "data",
+      "title": "关联表行数膨胀",
+      "prerequisites": "主键、关联基数",
+      "path": "references/roles/data-04.md"
+    },
+    {
+      "id": "data-05",
+      "role": "data",
+      "title": "数据质量与模式变化",
+      "prerequisites": "字段契约、空值",
+      "path": "references/roles/data-05.md"
+    },
+    {
+      "id": "data-06",
+      "role": "data",
+      "title": "增量同步与检查点",
+      "prerequisites": "游标、原子提交",
+      "path": "references/roles/data-06.md"
+    },
+    {
+      "id": "algorithms-01",
+      "role": "algorithms",
+      "title": "查询与候选召回",
+      "prerequisites": "集合、索引、匹配",
+      "path": "references/roles/algorithms-01.md"
+    },
+    {
+      "id": "algorithms-02",
+      "role": "algorithms",
+      "title": "排序与业务规则",
+      "prerequisites": "打分、基线",
+      "path": "references/roles/algorithms-02.md"
+    },
+    {
+      "id": "algorithms-03",
+      "role": "algorithms",
+      "title": "Top-K 与复杂度",
+      "prerequisites": "扫描、排序、堆",
+      "path": "references/roles/algorithms-03.md"
+    },
+    {
+      "id": "algorithms-04",
+      "role": "algorithms",
+      "title": "去重与滑动窗口",
+      "prerequisites": "哈希、队列、边界",
+      "path": "references/roles/algorithms-04.md"
+    },
+    {
+      "id": "algorithms-05",
+      "role": "algorithms",
+      "title": "推荐与冷启动",
+      "prerequisites": "候选、特征、反馈",
+      "path": "references/roles/algorithms-05.md"
+    },
+    {
+      "id": "algorithms-06",
+      "role": "algorithms",
+      "title": "离线与线上评估",
+      "prerequisites": "样本、指标、实验组",
+      "path": "references/roles/algorithms-06.md"
+    },
+    {
+      "id": "training-01",
+      "role": "training",
+      "title": "定义任务与标签",
+      "prerequisites": "输入、目标、标注",
+      "path": "references/roles/training-01.md"
+    },
+    {
+      "id": "training-02",
+      "role": "training",
+      "title": "数据切分与泄漏",
+      "prerequisites": "训练验证测试、实体身份",
+      "path": "references/roles/training-02.md"
+    },
+    {
+      "id": "training-03",
+      "role": "training",
+      "title": "误报漏报与阈值",
+      "prerequisites": "精确率、召回率、混淆矩阵",
+      "path": "references/roles/training-03.md"
+    },
+    {
+      "id": "training-04",
+      "role": "training",
+      "title": "过拟合与错误分析",
+      "prerequisites": "损失、泛化",
+      "path": "references/roles/training-04.md"
+    },
+    {
+      "id": "training-05",
+      "role": "training",
+      "title": "预训练微调与检索",
+      "prerequisites": "参数、上下文、数据来源",
+      "path": "references/roles/training-05.md"
+    },
+    {
+      "id": "training-06",
+      "role": "training",
+      "title": "模型版本与上线",
+      "prerequisites": "数据版本、配置、评估集",
+      "path": "references/roles/training-06.md"
+    },
+    {
+      "id": "inference-01",
+      "role": "inference",
+      "title": "首输出与完整延迟",
+      "prerequisites": "时间戳、流式响应",
+      "path": "references/roles/inference-01.md"
+    },
+    {
+      "id": "inference-02",
+      "role": "inference",
+      "title": "并发与吞吐",
+      "prerequisites": "排队、请求数、耗时",
+      "path": "references/roles/inference-02.md"
+    },
+    {
+      "id": "inference-03",
+      "role": "inference",
+      "title": "上下文与内存",
+      "prerequisites": "输入长度、并发、资源预算",
+      "path": "references/roles/inference-03.md"
+    },
+    {
+      "id": "inference-04",
+      "role": "inference",
+      "title": "批处理与等待",
+      "prerequisites": "批次、排队窗口",
+      "path": "references/roles/inference-04.md"
+    },
+    {
+      "id": "inference-05",
+      "role": "inference",
+      "title": "量化与质量回归",
+      "prerequisites": "数值精度、评估集",
+      "path": "references/roles/inference-05.md"
+    },
+    {
+      "id": "inference-06",
+      "role": "inference",
+      "title": "取消与容量释放",
+      "prerequisites": "任务身份、断开连接",
+      "path": "references/roles/inference-06.md"
+    },
+    {
+      "id": "agent-01",
+      "role": "agent",
+      "title": "上下文选择",
+      "prerequisites": "当前目标、来源、有效期",
+      "path": "references/roles/agent-01.md"
+    },
+    {
+      "id": "agent-02",
+      "role": "agent",
+      "title": "检索与引用",
+      "prerequisites": "切分、候选、来源",
+      "path": "references/roles/agent-02.md"
+    },
+    {
+      "id": "agent-03",
+      "role": "agent",
+      "title": "工具调用与参数",
+      "prerequisites": "结构化输入、授权",
+      "path": "references/roles/agent-03.md"
+    },
+    {
+      "id": "agent-04",
+      "role": "agent",
+      "title": "工具失败与停止",
+      "prerequisites": "错误分类、预算",
+      "path": "references/roles/agent-04.md"
+    },
+    {
+      "id": "agent-05",
+      "role": "agent",
+      "title": "外部文本与权限",
+      "prerequisites": "信任边界、工具范围",
+      "path": "references/roles/agent-05.md"
+    },
+    {
+      "id": "agent-06",
+      "role": "agent",
+      "title": "固定用例与任务验收",
+      "prerequisites": "预期、调用轨迹、业务结果",
+      "path": "references/roles/agent-06.md"
+    },
+    {
+      "id": "security-01",
+      "role": "security",
+      "title": "认证与会话退出",
+      "prerequisites": "身份凭据、有效期",
+      "path": "references/roles/security-01.md"
+    },
+    {
+      "id": "security-02",
+      "role": "security",
+      "title": "资源级授权",
+      "prerequisites": "当前身份、资源归属",
+      "path": "references/roles/security-02.md"
+    },
+    {
+      "id": "security-03",
+      "role": "security",
+      "title": "输入与查询安全",
+      "prerequisites": "参数绑定、结构与值",
+      "path": "references/roles/security-03.md"
+    },
+    {
+      "id": "security-04",
+      "role": "security",
+      "title": "前端内容与脚本",
+      "prerequisites": "文本与 HTML、输出编码",
+      "path": "references/roles/security-04.md"
+    },
+    {
+      "id": "security-05",
+      "role": "security",
+      "title": "上传与服务端访问边界",
+      "prerequisites": "文件类型、大小、目标地址",
+      "path": "references/roles/security-05.md"
+    },
+    {
+      "id": "security-06",
+      "role": "security",
+      "title": "凭据日志与最小权限",
+      "prerequisites": "秘密、操作范围",
+      "path": "references/roles/security-06.md"
+    }
+  ]
+}

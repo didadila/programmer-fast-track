@@ -1,0 +1,6 @@
+interface:
+  display_name: "程序员速成skill"
+  short_description: "用流程图与小事例理解十一类岗位，掌握常见任务、难点和交付判据"
+  default_prompt: "使用 $programmer-fast-track，从我的前端经验出发，用流程图和极小事例带我学习相邻岗位。"
+policy:
+  allow_implicit_invocation: true
